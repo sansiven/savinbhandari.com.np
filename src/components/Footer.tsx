@@ -38,7 +38,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/in/savin-bhandari"
+                  href="https://www.linkedin.com/in/sansiven"
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-accent-strong transition"
